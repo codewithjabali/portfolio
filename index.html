@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jabali Amunga | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-950 text-white font-sans">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full top-0 left-0 bg-gray-900 bg-opacity-90 backdrop-blur-lg shadow-lg z-50">
+    <div class="container mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-2xl font-bold text-indigo-400">Jabali Amunga</h1>
+      <button id="menu-btn" class="block md:hidden text-white focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none"
+          viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <ul id="menu"
+        class="hidden md:flex space-x-6 text-gray-300 font-medium md:static absolute bg-gray-900 md:bg-transparent top-16 left-0 w-full md:w-auto md:space-x-6 md:space-y-0 space-y-4 p-6 md:p-0 text-center md:text-left">
+        <li><a href="#about" class="hover:text-indigo-400">About</a></li>
+        <li><a href="#skills" class="hover:text-indigo-400">Skills</a></li>
+        <li><a href="#projects" class="hover:text-indigo-400">Projects</a></li>
+        <li><a href="#education" class="hover:text-indigo-400">Education</a></li>
+        <li><a href="#contact" class="hover:text-indigo-400">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="pt-32 pb-20 bg-gradient-to-r from-indigo-900 to-gray-900">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-center gap-10 text-center md:text-left">
+
+      <!-- Left: Text Section -->
+      <div class="flex-1 flex flex-col justify-center items-center md:items-start">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4 text-indigo-400">
+          Hi, I'm <span class="text-white">Jabali Amunga</span>
+        </h2>
+        <p class="text-lg mb-6 text-gray-300">
+          Backend Web Developer specialised in python Django and Flask frameworks.
+        </p>
+        <a href="#contact" class="bg-indigo-500 hover:bg-indigo-600 text-white px-8 py-3 rounded-full font-semibold transition">
+          Contact Me
+        </a>
+      </div>
+
+      <!-- Right: Profile Photo -->
+      <div class="flex-1 flex justify-center md:justify-end">
+        <img 
+          src="Whats.jpg" 
+          alt="Jabali Amunga" 
+          class="w-full max-w-xs sm:max-w-sm md:max-w-md lg:max-w-lg h-auto rounded-2xl border-4 border-indigo-500 shadow-2xl object-cover hover:scale-105 transition-transform duration-300"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-950 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-indigo-400 mb-6">Profile Summary</h2>
+      <p class="text-gray-300 leading-relaxed max-w-3xl mx-auto">
+        Motivated and detail-oriented Backend Web Developer with hands-on experience in Python, Django, and Flask.
+        Passionate about building scalable, secure, and performant web applications.
+        Strong problem-solving abilities and solid understanding of REST APIs and databases.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-20 bg-gray-900 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-indigo-400 mb-6">Technical Skills</h2>
+      <ul class="text-gray-300 space-y-2 max-w-2xl mx-auto">
+        <li>Languages: Python, JavaScript (basic), SQL, HTML/CSS (basic)</li>
+        <li>Frameworks: Django, Django REST Framework, Flask</li>
+        <li>Databases: PostgreSQL, MySQL, SQLite</li>
+        <li>Tools & Technologies: VS Code, GitHub</li>
+        <li>Other: ORM (basics)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="py-20 bg-gray-950 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-indigo-400 mb-6">Projects</h2>
+      <div class="space-y-6 text-gray-300 max-w-3xl mx-auto">
+        <div>
+          <h3 class="text-xl font-semibold text-white">🧠 Blog CMS System – Django</h3>
+          <p>Developed a full-stack content management system with user registration, login, and CRUD functionality using MySQL and PostgreSQL.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-white">📦 Task Manager API – Flask</h3>
+          <p>Built a RESTful API for managing tasks (create, update, delete) with Django.</p>
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold text-white">🛒 E-commerce Backend (In Progress) – Django + DRF</h3>
+          <p>Implementing a REST API for an e-commerce app with products, carts, orders, and payments modules.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20 bg-gray-900 text-center">
+    <div class="container mx-auto px-6">
+      <h2 class="text-3xl font-bold text-indigo-400 mb-6">Education</h2>
+      <ul class="text-gray-300 space-y-2 max-w-2xl mx-auto">
+        <li><strong>2024 – Present:</strong> Kisii University - Bachelor in Information Science and Technology</li>
+        <li><strong>2018 – 2023:</strong> Khasoko High School - KCSE</li>
+        <li><strong>2006 – 2013:</strong> Khasoko Primary School - KCPE</li>
+      </ul>
+      <p class="mt-4 text-gray-400">Self-taught backend developer through W3Schools, GeeksForGeeks, and YouTube tutorials.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-950 text-center">
+    <h2 class="text-3xl font-bold text-indigo-400 mb-6">Contact</h2>
+    <p class="text-gray-300 mb-2">📞 0112770449</p>
+    <p class="text-gray-300 mb-2">✉️ jabaliamunga@gmail.com</p>
+    <p class="text-gray-300 mb-4">🌐 <a href="https://github.com/codewithjabali" class="text-indigo-400 hover:underline">GitHub Profile</a></p>
+    <p class="text-gray-500">© 2025 Jabali Amunga. All rights reserved.</p>
+  </section>
+
+  <!-- Mobile Menu Script -->
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const menu = document.getElementById('menu');
+    menuBtn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
